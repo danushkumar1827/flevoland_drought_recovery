@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "Drought impact and recovery on Flevoland's farmland, 2017–2021: code and results"
+abstract: >-
+  Google Earth Engine scripts, Python notebooks and derived results for a short
+  analysis of the 2018 drought on arable land in Flevoland, the Netherlands.
+  MODIS NDVI anomalies (baseline 2003–2017), ERA5-Land climate anomalies and the
+  Dutch crop parcel register (BRP, 2017–2021) are combined to separate temporary
+  productivity losses from lasting land-use change.
+authors:
+  - family-names: Raghu
+    given-names: Danush
+    email: danushkumar1827@gmail.com
+    # orcid: "https://orcid.org/0009-0004-4891-7165"   # remove the # and add your ORCID if you have one
+version: 1.0.0
+date-released: "2026-12-14"   # change to the day you make the GitHub release
+license: MIT
+repository-code: "https://github.com/danushkumar1827/flevoland_drought_recovery"
+keywords:
+  - drought
+  - agricultural resilience
+  - land-use change
+  - remote sensing
+  - MODIS NDVI
+  - ERA5-Land
+  - Google Earth Engine
+  - crop parcels
+  - Netherlands
