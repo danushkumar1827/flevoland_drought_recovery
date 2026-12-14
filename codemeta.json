@@ -1,0 +1,31 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Drought impact and recovery on Flevoland's farmland, 2017–2021: code and results",
+  "description": "Google Earth Engine scripts, Python notebooks and derived results for a short analysis of the 2018 drought on arable land in Flevoland, the Netherlands. MODIS NDVI anomalies (baseline 2003–2017), ERA5-Land climate anomalies and the Dutch crop parcel register (BRP, 2017–2021) are combined to separate temporary productivity losses from lasting land-use change.",
+  "version": "1.0.0",
+  "datePublished": "2026-12-14",
+  "identifier": "https://doi.org/10.5281/zenodo.25191557",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/danushkumar1827/flevoland_drought_recovery",
+  "readme": "https://github.com/danushkumar1827/flevoland_drought_recovery/blob/main/README.md",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Danush",
+      "familyName": "Raghu",
+      "email": "danushkumar1827@gmail.com"
+    }
+  ],
+  "programmingLanguage": ["JavaScript (Google Earth Engine)", "Python"],
+  "runtimePlatform": ["Google Earth Engine Code Editor", "Python 3.11"],
+  "softwareRequirements": [
+    "numpy", "pandas", "geopandas", "pyogrio", "rasterio",
+    "pyproj", "shapely", "matplotlib", "contextily", "jupyterlab"
+  ],
+  "keywords": [
+    "drought", "agricultural resilience", "land-use change", "remote sensing",
+    "MODIS NDVI", "ERA5-Land", "Google Earth Engine", "crop parcels", "Netherlands"
+  ],
+  "developmentStatus": "active"
+}

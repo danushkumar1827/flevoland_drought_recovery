@@ -12,9 +12,10 @@ authors:
   - family-names: Raghu
     given-names: Danush
     email: danushkumar1827@gmail.com
-    # orcid: "https://orcid.org/0009-0004-4891-7165"   # remove the # and add your ORCID if you have one
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # remove the # and add your ORCID if you have one
 version: 1.0.0
-date-released: "2026-12-14"   # change to the day you make the GitHub release
+doi: "10.5281/zenodo.25191557"
+date-released: "2026-12-14"
 license: MIT
 repository-code: "https://github.com/danushkumar1827/flevoland_drought_recovery"
 keywords:
