@@ -1,0 +1,18 @@
+# Raw input data: not redistributed (download from PDOK / Google Earth Engine)
+brp/
+*.zip
+*.gdb/
+*.gpkg
+
+# Large map TIFFs (the JPG versions are in figures/maps/)
+figures/maps/*.tif
+outputs/maps/*.tif
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
